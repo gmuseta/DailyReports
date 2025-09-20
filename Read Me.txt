@@ -1,0 +1,8 @@
+This Programs is for recording Daily Jobs for specific indicators within hospitals
+
+Tracked indicators are :
+Clients tested
+Cliets Testing Positive
+Clients initiated on ART
+
+
